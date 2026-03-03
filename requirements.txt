@@ -1,0 +1,5 @@
+pytest==7.4.4
+requests==2.32.0
+jsonschema==4.21.0
+PyHamcrest==2.0.4
+pytest-html==4.1.1
